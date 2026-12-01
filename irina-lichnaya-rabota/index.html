@@ -1,0 +1,597 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Личная работа с Ириной Гребенюковой</title>
+<meta name="description" content="Личная работа с подсознанием и мышлением с Ириной Гребенюковой, тренером духовного роста и энерготерапевтом. Сессии, личный чат и поддержка, есть рассрочка.">
+<meta property="og:title" content="Личная работа с Ириной Гребенюковой">
+<meta property="og:description" content="Переход в новую ветку реальности рука об руку с проводником">
+<meta property="og:image" content="img/hero.jpg">
+<link rel="preload" href="img/hero.jpg" as="image">
+<style>
+/* VOICE: деловой, теплый, дорогой
+   IDEA: вечерний кабинет, свет лампы на шоколадном фоне, золотые акценты
+   PICTURE: Ирина на главном экране в теплом свете
+   COLOUR+TYPE: шоколад, золото, крем; Lora курсив для заголовков, Montserrat капсом для акцентов
+   LAYOUT: польза сверху, стоимость и рассрочка в самом низу */
+@font-face{font-family:"Lora";src:url(fonts/lora.woff) format("woff");font-weight:400 700;font-style:normal;font-display:swap}
+@font-face{font-family:"Lora";src:url(fonts/lora-i.woff) format("woff");font-weight:400 700;font-style:italic;font-display:swap}
+@font-face{font-family:"Montserrat";src:url(fonts/mont.woff) format("woff");font-weight:300 800;font-display:swap}
+:root{
+  --bg:#1e1611; --bg2:#271d16; --card:#2f241c; --line:rgba(214,176,112,.22);
+  --gold:#d4ae6e; --gold2:#e9cf9d; --cream:#f3e8d8; --soft:#cdbba4; --muted:#9c8a74;
+  --r:22px;
+}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}
+html{scroll-behavior:smooth}
+body{font-family:"Montserrat",system-ui,sans-serif;color:var(--cream);background:var(--bg);font-size:20px;line-height:1.7;-webkit-font-smoothing:antialiased;overflow-x:clip}
+img{display:block;max-width:100%}
+a{color:inherit}
+.wrap{max-width:1120px;margin:0 auto;padding:0 28px}
+.narrow{max-width:820px}
+h1,h2,h3{font-weight:700;line-height:1.15}
+h1{font-size:clamp(36px,5.2vw,60px);text-transform:uppercase;letter-spacing:.02em;color:var(--gold2)}
+h2{font-family:"Lora",Georgia,serif;font-style:italic;font-weight:500;font-size:clamp(36px,4.6vw,54px);color:var(--gold2);margin-bottom:30px;text-align:center}
+h2.left{text-align:left}
+h3{font-size:21px;text-transform:uppercase;letter-spacing:.04em;color:var(--cream);margin-bottom:10px}
+.g{color:var(--gold)}
+p+p{margin-top:16px}
+p{color:var(--soft)}
+.kicker{font-size:15px;font-weight:700;letter-spacing:.22em;text-transform:uppercase;color:var(--gold);margin-bottom:14px;text-align:center}
+section{padding:90px 0;position:relative}
+.glow{background:radial-gradient(ellipse at 70% 20%,rgba(212,174,110,.16),transparent 60%),var(--bg)}
+.alt{background:radial-gradient(ellipse at 20% 0%,rgba(212,174,110,.10),transparent 55%),var(--bg2)}
+.btn{display:inline-flex;align-items:center;justify-content:center;background:linear-gradient(180deg,#e2c084,#b98d4c);color:#24180f;text-decoration:none;font-weight:800;font-size:18px;letter-spacing:.08em;text-transform:uppercase;padding:22px 40px;border-radius:999px;box-shadow:0 14px 34px -14px rgba(212,174,110,.7);transition:transform .2s}
+.btn:hover{transform:translateY(-2px)}
+.btn.ghost{background:transparent;color:var(--gold2);border:2px solid var(--gold);box-shadow:none}
+.note{font-size:16px;color:var(--muted);margin-top:14px}
+.center{text-align:center}
+
+/* hero */
+.hero{background:radial-gradient(ellipse at 72% 45%,rgba(226,192,132,.30),transparent 55%),linear-gradient(180deg,#2a1e16,#1e1611);padding:36px 0 0;overflow:hidden}
+.nav{display:flex;justify-content:space-between;align-items:center;font-size:15px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;padding-bottom:30px;color:var(--gold)}
+.nav a{text-decoration:none}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:30px;align-items:end}
+.hero-text{padding-bottom:90px}
+.hero .script{font-family:"Lora",serif;font-style:italic;font-size:28px;color:var(--soft);margin:18px 0 30px}
+.hero .lead{font-size:21px;color:var(--soft);max-width:540px;margin-bottom:34px}
+.hero .lead b{color:var(--gold2)}
+.hero-photo img{width:100%;max-height:690px;object-fit:contain;object-position:bottom}
+.pill{display:inline-block;border:1px solid var(--gold);color:var(--gold2);border-radius:999px;padding:10px 22px;font-size:15px;font-weight:700;letter-spacing:.12em;text-transform:uppercase}
+
+/* list with icons */
+.list{max-width:860px;margin:0 auto}
+.li{display:grid;grid-template-columns:40px 1fr;gap:16px;padding:16px 0;border-bottom:1px solid var(--line);font-size:20px;color:var(--cream)}
+.li i{font-style:normal;color:var(--gold);font-size:22px;line-height:1.5}
+.after{max-width:820px;margin:44px auto 0;text-align:center;font-family:"Lora",serif;font-style:italic;font-size:26px;line-height:1.5;color:var(--gold2)}
+
+.quote{border-left:3px solid var(--gold);padding:6px 0 6px 28px;font-family:"Lora",serif;font-size:28px;line-height:1.45;margin:34px 0;font-style:italic;color:var(--gold2)}
+
+/* cards */
+.grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:34px}
+.card .n{font-family:"Lora",serif;font-style:italic;font-size:44px;color:var(--gold);line-height:1;margin-bottom:16px}
+.card p{font-size:18px}
+.wide{margin-top:24px;border:1px solid var(--gold);border-radius:var(--r);padding:36px 40px;background:linear-gradient(120deg,rgba(212,174,110,.14),rgba(212,174,110,.04))}
+.wide h3{color:var(--gold2)}
+.wide p{color:var(--cream);font-size:19px}
+
+/* steps */
+.step{display:grid;grid-template-columns:80px 1fr;gap:22px;padding:28px 0;border-top:1px solid var(--line)}
+.step:last-child{border-bottom:1px solid var(--line)}
+.step .n{font-family:"Lora",serif;font-style:italic;font-size:48px;color:var(--gold);line-height:1}
+.step .res{margin-top:12px;font-size:16px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--gold2)}
+
+/* results */
+.res-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:56px;align-items:center}
+.res-grid img{border-radius:var(--r);height:600px;width:100%;object-fit:cover;object-position:50% 15%;border:1px solid var(--line)}
+
+/* cases */
+.case{display:grid;grid-template-columns:1.2fr .8fr;gap:40px;background:var(--card);border:1px solid var(--line);border-radius:28px;padding:44px;margin-bottom:26px;align-items:start}
+.case .who{font-size:14px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);margin-bottom:10px}
+.case h3{font-family:"Lora",serif;font-style:italic;text-transform:none;letter-spacing:0;font-weight:500;font-size:30px;color:var(--gold2);margin-bottom:16px}
+.case .li{font-size:18px;padding:10px 0}
+.case .ab{display:flex;gap:12px;margin-top:20px;flex-wrap:wrap}
+.case .ab span{border:1px solid var(--gold);border-radius:12px;padding:10px 16px;font-size:16px;color:var(--cream)}
+.case .ab b{color:var(--gold2)}
+.shot{border-radius:18px;overflow:hidden;border:1px solid var(--line)}
+.extra-shot{max-width:420px;margin:0 auto;border-radius:18px;overflow:hidden;border:1px solid var(--line)}
+.disclaim{font-size:15px;color:var(--muted);text-align:center;margin-top:18px}
+
+/* about */
+.about-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:56px;align-items:center}
+.about-grid img{border-radius:240px 240px 24px 24px;height:640px;width:100%;object-fit:cover;object-position:50% 20%;border:1px solid var(--line)}
+
+/* faq */
+details{border-bottom:1px solid var(--line);padding:22px 0}
+summary{cursor:pointer;font-family:"Lora",serif;font-style:italic;font-size:25px;color:var(--cream);list-style:none;display:flex;justify-content:space-between;gap:20px}
+summary::-webkit-details-marker{display:none}
+summary:after{content:"+";color:var(--gold);font-size:30px;line-height:1;font-style:normal}
+details[open] summary:after{content:"×"}
+details p{margin-top:12px}
+
+/* price */
+.price-sec{background:radial-gradient(ellipse at 50% 0%,rgba(226,192,132,.22),transparent 60%),#18110d}
+.installment{max-width:860px;margin:0 auto 36px;text-align:center;border:2px solid var(--gold);border-radius:28px;padding:34px 30px;background:rgba(212,174,110,.08)}
+.installment .big{font-size:clamp(24px,3vw,34px);font-weight:800;text-transform:uppercase;letter-spacing:.06em;color:var(--gold2)}
+.installment p{margin-top:10px;color:var(--cream)}
+.price-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+.price{background:var(--card);border:1px solid var(--line);border-radius:28px;padding:38px;display:flex;flex-direction:column}
+.price.main{border:2px solid var(--gold);background:linear-gradient(160deg,#3a2b1f,#2a1f17)}
+.price .tag{align-self:flex-start;font-size:13px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;background:var(--gold);color:#24180f;border-radius:999px;padding:6px 14px;margin-bottom:16px}
+.price h3{font-size:20px}
+.price .sum{font-family:"Lora",serif;font-size:42px;color:var(--gold2);margin:4px 0 4px}
+.price .per{font-size:16px;color:var(--gold);font-weight:700;margin-bottom:16px}
+.price ul{list-style:none;margin-bottom:24px;flex:1}
+.price li{padding:7px 0 7px 26px;position:relative;font-size:17px;color:var(--soft)}
+.price li:before{content:"✦";position:absolute;left:0;color:var(--gold);font-size:14px;top:10px}
+.small-prices{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;margin-top:22px}
+.small-prices .price{padding:30px 34px}
+.small-prices .sum{font-size:32px}
+
+/* final */
+.final{text-align:center;padding:90px 28px 100px;background:radial-gradient(ellipse at 50% 100%,rgba(226,192,132,.25),transparent 60%),#18110d}
+.final p{max-width:700px;margin:0 auto 34px;font-size:21px}
+.final .gift{display:block;margin-top:22px;font-size:17px;color:var(--gold2)}
+footer{text-align:center;font-size:14px;color:var(--muted);padding:30px 20px 50px;background:#18110d;line-height:1.6}
+
+.sticky{position:fixed;left:16px;right:16px;bottom:16px;display:none;z-index:9;opacity:0;pointer-events:none;transition:opacity .3s}
+.sticky.on{opacity:1;pointer-events:auto}
+
+@media(max-width:900px){
+  body{font-size:18px}
+  section{padding:66px 0}
+  .wrap{padding:0 20px}
+  .hero-grid,.res-grid,.about-grid,.case{grid-template-columns:1fr}
+  .hero-text{padding-bottom:0;text-align:center}
+  .hero .lead{margin-left:auto;margin-right:auto}
+  .hero-photo{order:-1}.hero-photo img{max-height:440px;margin:0 auto}
+  .nav{font-size:12px}
+  .grid3,.price-grid,.small-prices{grid-template-columns:1fr}
+  .res-grid img,.about-grid img{height:460px}
+  .case{padding:26px}
+  .step{grid-template-columns:56px 1fr;gap:12px}
+  .sticky{display:flex}
+  footer{padding-bottom:110px}
+  .btn{padding:20px 28px;font-size:16px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}}
+
+/* nav links */
+.nav .links{display:flex;gap:22px;align-items:center}
+.nav .links a{color:var(--soft)}
+.nav .links a:hover{color:var(--gold2)}
+.nav .links a.cta{color:#24180f;background:var(--gold);padding:9px 18px;border-radius:999px}
+.hero .btns{display:flex;gap:14px;flex-wrap:wrap}
+
+/* requests */
+.req{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:10px}
+.rq{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:28px 28px 26px}
+.rq .t{font-family:"Lora",serif;font-style:italic;font-size:26px;color:var(--gold2);margin-bottom:8px}
+.rq p{font-size:17px}
+
+/* approach */
+.ap-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:56px;align-items:center}
+.ap-grid img{border-radius:24px;height:620px;width:100%;object-fit:cover;object-position:50% 15%;border:1px solid var(--line)}
+.pillars{margin-top:26px}
+.pl{display:grid;grid-template-columns:52px 1fr;gap:16px;padding:16px 0;border-top:1px solid var(--line)}
+.pl .n{font-family:"Lora",serif;font-style:italic;font-size:32px;color:var(--gold);line-height:1.1}
+.pl b{display:block;color:var(--cream);font-size:19px;margin-bottom:4px}
+.pl p{font-size:17px}
+
+/* how with photo */
+.how-photo{margin:0 0 30px;border-radius:24px;overflow:hidden;border:1px solid var(--line)}
+.how-photo img{width:100%;height:420px;object-fit:cover;object-position:50% 30%}
+
+/* form */
+.form-sec{background:radial-gradient(ellipse at 80% 50%,rgba(226,192,132,.20),transparent 60%),#1b130e}
+.form-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:40px;align-items:end}
+.form-grid .ph img{width:100%;max-height:640px;object-fit:contain;object-position:bottom}
+form{background:var(--card);border:1px solid var(--line);border-radius:28px;padding:38px}
+.fld{margin-bottom:18px}
+.fld label,.fld .lab{display:block;font-size:14px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--gold);margin-bottom:8px}
+.fld input[type=text],.fld textarea,.fld select{width:100%;background:#1e1611;border:1px solid var(--line);border-radius:14px;color:var(--cream);font:inherit;font-size:17px;padding:14px 16px;min-height:50px}
+.fld textarea{min-height:110px;resize:vertical}
+.fld input:focus,.fld textarea:focus,.fld select:focus{outline:2px solid var(--gold);outline-offset:1px}
+.chips{display:flex;flex-wrap:wrap;gap:10px}
+.chips label{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--line);border-radius:999px;padding:10px 16px;font-size:16px;color:var(--cream);text-transform:none;letter-spacing:0;font-weight:500;cursor:pointer;margin:0}
+.chips input{accent-color:#d4ae6e}
+.chips label:has(input:checked){border-color:var(--gold);background:rgba(212,174,110,.14)}
+.agree{display:flex;gap:10px;align-items:flex-start;font-size:14px;color:var(--muted);margin:6px 0 20px}
+.agree input{margin-top:4px;accent-color:#d4ae6e}
+form .btn{width:100%;border:0;cursor:pointer;font-family:inherit}
+.err{color:#f0a58a;font-size:15px;margin-top:10px;min-height:1em}
+.thanks{display:none;text-align:center;padding:20px 0}
+.thanks .t{font-family:"Lora",serif;font-style:italic;font-size:32px;color:var(--gold2);margin-bottom:12px}
+.thanks p{margin-bottom:20px}
+
+/* socials */
+.soc{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin-top:26px}
+.soc a{display:inline-flex;align-items:center;gap:10px;border:1px solid var(--line);border-radius:999px;padding:12px 22px;text-decoration:none;color:var(--cream);font-size:16px}
+.soc a:hover{border-color:var(--gold)}
+.soc svg{width:20px;height:20px;fill:var(--gold)}
+footer .soc{margin:0 0 16px}
+
+@media(max-width:900px){
+  .nav .links a:not(.cta){display:none}
+  .req{grid-template-columns:1fr}
+  .ap-grid,.form-grid{grid-template-columns:1fr}
+  .ap-grid img{height:440px}
+  .how-photo img{height:260px}
+  .form-grid .ph{order:-1}
+  .form-grid .ph img{max-height:380px;margin:0 auto}
+  form{padding:26px}
+}
+
+/* framed portraits (override hero) */
+.hero{padding-bottom:80px}
+.hero-grid{grid-template-columns:1.05fr .95fr;gap:56px;align-items:center}
+.hero-text{padding-bottom:0}
+.frame{position:relative;padding:12px;border:1px solid rgba(212,174,110,.55);border-radius:300px 300px 26px 26px;background:linear-gradient(180deg,rgba(212,174,110,.10),transparent)}
+.frame img{display:block;width:100%;height:auto;aspect-ratio:3/4;object-fit:cover;object-position:50% 12%;border-radius:290px 290px 18px 18px}
+.frame:after{content:"";position:absolute;inset:-14px;border:1px solid rgba(212,174,110,.18);border-radius:310px 310px 34px 34px;pointer-events:none}
+.hero-photo{max-width:470px;justify-self:end;width:100%}
+.hero-photo img{max-height:none}
+.form-grid{align-items:center}
+.form-grid .ph{max-width:440px;justify-self:end;width:100%}
+.form-grid .ph img{max-height:none}
+
+@media(max-width:900px){
+  .hero-grid{grid-template-columns:1.1fr .9fr;gap:26px}
+  .hero-text{text-align:left}
+  .hero .lead{margin-left:0;font-size:18px}
+  .hero-photo{order:0}
+  .hero .script{font-size:22px;margin:12px 0 18px}
+  .form-grid{grid-template-columns:1fr}
+  .form-grid .ph{order:-1;max-width:320px;justify-self:center}
+}
+@media(max-width:600px){
+  .hero{padding:0 0 40px;position:relative}
+  .hero .wrap{padding:0}
+  .nav{position:absolute;top:0;left:0;right:0;z-index:3;padding:18px 20px}
+  .hero-grid{display:flex;flex-direction:column}
+  .hero-photo{order:-1}
+  .hero-photo{max-width:none}
+  .hero-photo .frame{padding:0;border:0;border-radius:0;background:none}
+  .hero-photo .frame:after{display:none}
+  .hero-photo .frame img{border-radius:0;aspect-ratio:auto;height:74vh;min-height:460px;object-position:50% 10%;-webkit-mask-image:linear-gradient(180deg,#000 62%,transparent 100%);mask-image:linear-gradient(180deg,#000 62%,transparent 100%)}
+  .hero-text{position:relative;z-index:2;margin-top:-140px;padding:0 20px;text-align:center}
+  .hero .lead{margin:0 auto 26px}
+  .hero .btns{justify-content:center}
+  .hero h1{font-size:34px}
+}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="nav"><span>Ирина Гребенюкова</span>
+      <div class="links">
+        <a href="https://www.youtube.com/@irina_florise" target="_blank" rel="noopener">YouTube</a>
+        <a href="https://t.me/peoplenewtning" target="_blank" rel="noopener">Канал</a>
+        <a class="cta" href="#anketa">Анкета</a>
+      </div>
+    </div>
+    <div class="hero-grid">
+      <div class="hero-text">
+        <span class="pill">Личная работа с Ириной</span>
+        <h1 style="margin-top:26px">Переход в новую <span class="g">ветку реальности</span></h1>
+        <div class="script">рука об руку с проводником</div>
+        <p class="lead">Мы вместе уберем страхи, сомнения и старые сценарии, которые годами управляют вашей жизнью. И вы начнете действовать <b>из новой себя</b>. Я буду рядом на каждом шаге ♥️</p>
+        <div class="btns">
+          <a class="btn" href="#anketa">Хочу в личную работу</a>
+          <a class="btn ghost" href="https://t.me/florise_irina" target="_blank" rel="noopener">Написать Ирине</a>
+        </div>
+        <p class="note">Заполните короткую анкету, и я лично свяжусь с вами</p>
+      </div>
+      <div class="hero-photo"><div class="frame"><img src="img/hero.jpg" alt="Ирина Гребенюкова" width="900" height="1200"></div></div>
+    </div>
+  </div>
+</header>
+
+<section class="glow">
+  <div class="wrap">
+    <div class="kicker">Для кого личная работа</div>
+    <h2>Вроде все есть, а жизнь на паузе</h2>
+    <div class="list">
+      <div class="li"><i>✦</i>Начинаете и не доводите до конца. Сливаетесь с задач, хотя прекрасно знаете, что делать</div>
+      <div class="li"><i>✦</i>Прошли уже не один курс, а реальность та же: те же деньги, те же отношения, та же усталость</div>
+      <div class="li"><i>✦</i>Энергия утекает на мысли: про мужа, про деньги, про «а вдруг не получится»</div>
+      <div class="li"><i>✦</i>Стараетесь быть хорошей для всех, а себя ставите в самый конец списка</div>
+      <div class="li"><i>✦</i>Хочется большего, но страшно. И мозг каждый раз находит, почему «сейчас не время»</div>
+      <div class="li"><i>✦</i>Держите все под контролем, потому что кажется: отпустишь, и все рухнет</div>
+    </div>
+    <p class="after">Мои хорошие, это не лень и не «со мной что-то не так». Это убеждения, которые сидят в подсознании и решают за вас</p>
+  </div>
+</section>
+
+<section class="alt">
+  <div class="wrap">
+    <div class="kicker">С какими запросами приходят</div>
+    <h2>С чем мы работаем</h2>
+    <div class="req">
+      <div class="rq"><div class="t">Деньги</div><p>Доход стоит на месте, страшно поднять цену, деньги приходят и сразу уходят</p></div>
+      <div class="rq"><div class="t">Отношения</div><p>Рядом не тот человек или рядом никого. Пропала близость, живете как соседи</p></div>
+      <div class="rq"><div class="t">Реализация</div><p>Не делаете то, ради чего пришли. Страшно проявляться и заявлять о себе</p></div>
+      <div class="rq"><div class="t">Состояние</div><p>Нет сил, тревога, живете на автомате. Хочется снова чувствовать радость</p></div>
+      <div class="rq"><div class="t">Найти себя</div><p>Живете чужую жизнь и чужие ожидания. Хочется понять, чего хотите именно вы</p></div>
+      <div class="rq"><div class="t">Самоценность</div><p>Ставите себя на последнее место, не можете выбрать себя без чувства вины</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="glow">
+  <div class="wrap res-grid">
+    <img src="img/menyaetsya.jpg" alt="Ирина" loading="lazy">
+    <div>
+      <div class="kicker" style="text-align:left">Что может измениться</div>
+      <h2 class="left">Вы перестаете жить из «надо»</h2>
+      <div class="li"><i>✦</i>Появляется уверенность в себе и ощущение «мне можно»</div>
+      <div class="li"><i>✦</i>Становится легко выбирать себя и говорить о своих желаниях</div>
+      <div class="li"><i>✦</i>Возвращается энергия: вы делаете, а не уговариваете себя</div>
+      <div class="li"><i>✦</i>Меняется отношение к деньгам и к своей ценности</div>
+      <div class="li"><i>✦</i>Отношения с близкими становятся теплее и честнее</div>
+      <div class="li"><i>✦</i>Вы понимаете, как держать это состояние дальше самой</div>
+    </div>
+  </div>
+</section>
+
+<section class="alt">
+  <div class="wrap narrow">
+    <div class="kicker">Почему самой не получается</div>
+    <h2>Можно купить еще один курс. А можно убрать причину</h2>
+    <p>Вы умная, сильная женщина. Вы много учитесь, работаете над собой и, скорее всего, уже головой понимаете, откуда растут ваши страхи.</p>
+    <p>Но понять и изменить это разные вещи. Убеждение не уходит от того, что вы про него прочитали. Оно уходит, когда мы его проработали, поставили на его место новое, и вы прожили это новое в действиях.</p>
+    <p class="quote">«Чтобы получить изменения в жизни, нужно изменить убеждения о ней»</p>
+    <p>Самой себе операцию не сделаешь. Нужен проводник, который видит больше и поможет выйти в другой масштаб сознания. В личной работе вы не остаетесь с этим один на один. Это ваш островок безопасности, бережно, с любовью и без шанса откатиться назад 🙏🏻</p>
+  </div>
+</section>
+
+<section class="glow">
+  <div class="wrap ap-grid">
+    <div>
+      <div class="kicker" style="text-align:left">Авторский подход</div>
+      <h2 class="left">Сначала мысль, потом реальность</h2>
+      <p>Реальность догоняет ваши мысли, решения и действия. Поэтому я работаю не с последствиями, а с тем, кем вы себя ощущаете прямо сейчас. Как вы себя определяете, так и проявляется ваша жизнь.</p>
+      <div class="pillars">
+        <div class="pl"><div class="n">I</div><div><b>Подсознание</b><p>Находим и мягко убираем убеждения и сценарии, которые достались от семьи, школы, прошлого опыта</p></div></div>
+        <div class="pl"><div class="n">II</div><div><b>Мышление</b><p>Создаем новые убеждения и новую стратегию мышления из знания себя, а не из чужого «надо»</p></div></div>
+        <div class="pl"><div class="n">III</div><div><b>Действия</b><p>Переводим новое в непривычные для вас действия. Путь к новой реальности лежит через то, чего вы еще не делали</p></div></div>
+      </div>
+    </div>
+    <img src="img/podhod.jpg" alt="Ирина Гребенюкова" loading="lazy">
+  </div>
+</section>
+
+<section class="alt">
+  <div class="wrap">
+    <div class="kicker">Как проходит работа</div>
+    <h2>Мы идем вместе, в вашем темпе</h2>
+    <div class="how-photo"><img src="img/sozvon.jpg" alt="Ирина на созвоне" loading="lazy"></div>
+    <div class="grid3">
+      <div class="card"><div class="n">01</div><h3>Сессии</h3><p>Аудио созвоны раз или два в неделю, смотрим по состоянию вашей психики. День и время выбираем вместе на первой встрече, под ваш график.</p></div>
+      <div class="card"><div class="n">02</div><h3>Личный чат</h3><p>Поднялись программы, негативные мысли, просело состояние? Сразу пишете мне. Если нужно, назначаем дополнительную проработку, и доплачивать за нее не надо.</p></div>
+      <div class="card"><div class="n">03</div><h3>Задания</h3><p>Поэтапно даю простые задания, в которых вы пробуете жить новой реальностью. Мозгу понятно и не страшно, а новые действия дают новый результат.</p></div>
+    </div>
+    <div class="wide"><h3>Без жестких рамок</h3><p>Мы идем в вашем темпе. Можно делать перерывы и отдыхать, психика может сопротивляться, и это нормально. Если не уложимся в месяц, я все равно продолжаю с вами работать, обычно это около полутора месяцев, и доплачивать не нужно. Как наметили, так и придем ♥️</p></div>
+  </div>
+</section>
+
+<section class="glow">
+  <div class="wrap narrow">
+    <div class="kicker">Этапы</div>
+    <h2>Что мы сделаем в совместной работе</h2>
+    <div class="step"><div class="n">01</div><div><h3>Определяем цель</h3><p>Разбираем вашу ситуацию, ставим цель и решаем, с чем работаем в первую очередь. Никаких шаблонов, все исходит из вас.</p><div class="res">Ясность, куда идем и зачем</div></div></div>
+    <div class="step"><div class="n">02</div><div><h3>Убираем то, что держит</h3><p>Прорабатываем ограничивающие программы, страхи, сомнения, внутренние конфликты. Те самые «у меня не получится», «я еще недостаточно хороша», «нельзя выделяться».</p><div class="res">Уходят напряжение и вечные «потом»</div></div></div>
+    <div class="step"><div class="n">03</div><div><h3>Строим новое видение</h3><p>Создаем новые убеждения и новую стратегию мышления. Вы начинаете по-другому смотреть на себя, на деньги, на отношения.</p><div class="res">Внутренняя опора и уверенность</div></div></div>
+    <div class="step"><div class="n">04</div><div><h3>Действуем по-новому</h3><p>Новое мышление переводим в действия. Получаем первые результаты и закрепляем, чтобы дальше вы могли повторять это сами.</p><div class="res">Первые результаты на материи</div></div></div>
+  </div>
+</section>
+
+<section class="alt">
+  <div class="wrap">
+    <div class="kicker">Истории клиенток</div>
+    <h2>Результаты на материи</h2>
+    <div class="case">
+      <div>
+        <div class="who">Наталья · косметолог · личная работа 2 месяца</div>
+        <h3>Из «пусть хоть какой-то мужчина будет» в свою квартиру и новую себя</h3>
+        <p>Пришла с убеждениями «я никому не нужна, мне уже 40». Была согласна даже на отношения, которые ее не устраивали.</p>
+        <div class="li"><i>✦</i>Вышли из этих убеждений, появились уверенность и самоценность</div>
+        <div class="li"><i>✦</i>Убрали завышенные ожидания от других, она начала смело заявлять о своих желаниях</div>
+        <div class="li"><i>✦</i>Научились делать выбор из знания себя</div>
+        <div class="ab"><span><b>1й месяц:</b> подарки и внимание от мужчин</span><span><b>2й месяц:</b> своя квартира и ремонт, как хотела душа</span></div>
+      </div>
+      <div class="shot"><img src="img/otzyv2.jpg" alt="Сообщение клиентки" loading="lazy"></div>
+    </div>
+    <div class="case">
+      <div>
+        <div class="who">Наталья · художник и преподаватель</div>
+        <h3>От картин за 2 500 ₽ к чеку 60 000 ₽ и премии 1 000 000 ₽</h3>
+        <p>Пришла с убеждением, что художники много не зарабатывают, а найм это стабильность. Доход был около 60 000 ₽.</p>
+        <div class="li"><i>✦</i>Подняли самооценку и вернули ресурсы на целевые действия</div>
+        <div class="li"><i>✦</i>Убрали негативные убеждения о художниках и своей посредственности</div>
+        <div class="li"><i>✦</i>Она начала смело продвигать картины и брать за них достойную плату</div>
+        <div class="ab"><span><b>Картина:</b> 2 500 ₽ → 60 000 ₽</span><span><b>Конкурс:</b> премия 1 000 000 ₽</span></div>
+      </div>
+      <div class="shot"><img src="img/otzyv3.jpg" alt="Сообщение клиентки о премии" loading="lazy"></div>
+    </div>
+    <div class="extra-shot"><img src="img/otzyv1.jpg" alt="Отзыв клиентки" loading="lazy"></div>
+    <p class="disclaim">Имена изменены, клиентки пожелали остаться инкогнито. Результат у каждой свой и зависит от того, насколько вы включаетесь в работу.</p>
+  </div>
+</section>
+
+<section class="glow">
+  <div class="wrap about-grid">
+    <img src="img/obo-mne.jpg" alt="Ирина Гребенюкова" loading="lazy">
+    <div>
+      <div class="kicker" style="text-align:left">Обо мне</div>
+      <h2 class="left">Ирина Гребенюкова</h2>
+      <p>Тренер духовного роста и энерготерапевт. Работаю с подсознанием и мышлением. Автор программы «Переход: новое сознание».</p>
+      <p>Я сама прошла этот путь. Когда я выбрала себя и начала делать действия по своей методике, моя реальность стала стремительно меняться: другой дом, другие деньги, другие отношения.</p>
+      <p>Моя задача как проводника не дать вам застрять. Я держу вас в ресурсе, а вы делаете шаги, на которые раньше не решались ♥️</p>
+      <div class="soc" style="justify-content:flex-start">
+        <a href="https://www.youtube.com/@irina_florise" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M23 7.2a3 3 0 0 0-2.1-2.1C19 4.6 12 4.6 12 4.6s-7 0-8.9.5A3 3 0 0 0 1 7.2 31 31 0 0 0 .5 12a31 31 0 0 0 .5 4.8 3 3 0 0 0 2.1 2.1c1.9.5 8.9.5 8.9.5s7 0 8.9-.5a3 3 0 0 0 2.1-2.1 31 31 0 0 0 .5-4.8 31 31 0 0 0-.5-4.8zM9.7 15.1V8.9l5.8 3.1z"/></svg>YouTube</a>
+        <a href="https://t.me/peoplenewtning" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M21.9 4.3 18.6 20c-.2 1.1-.9 1.4-1.8.9l-5-3.7-2.4 2.3c-.3.3-.5.5-1 .5l.4-5.1 9.2-8.3c.4-.4-.1-.6-.6-.2L6 13.6l-4.9-1.5c-1.1-.3-1.1-1.1.2-1.6L20.4 3c.9-.3 1.7.2 1.5 1.3z"/></svg>Telegram канал</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="alt">
+  <div class="wrap narrow">
+    <div class="kicker">Частые вопросы</div>
+    <h2>Если есть сомнения</h2>
+    <details><summary>Сейчас не время, займусь этим попозже</summary><p>Знакомо: «вот закончу запуск», «вот осенью». Но если вы и ваше состояние все время не на первом месте, то как долго еще получится так тянуть? Время встреч подбираем под ваш график, перерывы возможны.</p></details>
+    <details><summary>Я только что купила обучение, не потяну</summary><p>Обучение дает знания. Личная работа убирает то, что мешает эти знания применять. Часто именно поэтому купленные курсы и не дают результата. Есть рассрочка, оплату можно разбить на комфортные части.</p></details>
+    <details><summary>Я уже работала с психологом. Чем это отличается?</summary><p>Мы не просто разговариваем о прошлом. Мы находим конкретные убеждения, прорабатываем их и сразу переводим новое мышление в действия. Плюс между встречами вы со мной на связи.</p></details>
+    <details><summary>А если я не уложусь в месяц?</summary><p>Ничего страшного. Психика может сопротивляться, нужны паузы, это нормально. Мы работаем до намеченного результата, обычно это около полутора месяцев, и доплачивать не нужно.</p></details>
+    <details><summary>А если у меня не получится?</summary><p>«У меня не получится» говорит ребенок внутри вас. Это одно из первых убеждений, с которыми мы работаем. На первой встрече ставим цель именно под вашу ситуацию.</p></details>
+    <details><summary>Как попасть в работу?</summary><p>Заполните анкету внизу страницы. Я посмотрю ваш запрос, напишу вам лично, и мы договоримся о первом шаге.</p></details>
+  </div>
+</section>
+
+<section class="price-sec" id="price">
+  <div class="wrap">
+    <div class="kicker">Форматы и стоимость</div>
+    <h2>Выбирайте, как пойдем</h2>
+    <div class="installment">
+      <div class="big">Есть рассрочка</div>
+      <p>Оплату можно разбить на комфортные ежемесячные платежи. Напишите мне, и подберем удобный вариант именно для вас</p>
+    </div>
+    <div class="price-grid">
+      <div class="price main">
+        <span class="tag">Глубокая работа</span>
+        <h3>Личная работа · 2 месяца</h3>
+        <div class="sum">300 000 ₽</div>
+        <div class="per">можно в рассрочку</div>
+        <ul>
+          <li>До 20 сессий</li>
+          <li>Личный чат и моя поддержка между встречами</li>
+          <li>Дополнительные проработки без доплаты</li>
+          <li>Время закрепить результат и выйти на новый уровень</li>
+        </ul>
+        <a class="btn" href="#anketa" data-format="Личная работа 2 месяца">Хочу в работу</a>
+      </div>
+      <div class="price">
+        <span class="tag">Старт</span>
+        <h3>Личная работа · 1 месяц</h3>
+        <div class="sum">от 160 000 ₽</div>
+        <div class="per">можно в рассрочку</div>
+        <ul>
+          <li>Около 10 сессий, раз или два в неделю</li>
+          <li>Личный чат и дополнительные проработки без доплаты</li>
+          <li>Не уложились в месяц? Продолжаем без доплаты</li>
+          <li>Цель и план на первой встрече</li>
+        </ul>
+        <a class="btn ghost" href="#anketa" data-format="Личная работа 1 месяц">Хочу в работу</a>
+      </div>
+    </div>
+    <div class="small-prices">
+      <div class="price">
+        <h3>Личная консультация</h3>
+        <div class="sum">50 000 ₽</div>
+        <ul><li>Для тех, кто хочет разложить все по полочкам и дальше двигаться самостоятельно</li></ul>
+        <a class="btn ghost" href="#anketa" data-format="Личная консультация">Записаться</a>
+      </div>
+      <div class="price">
+        <h3>«Мне только спросить»</h3>
+        <div class="sum">5 000 ₽</div>
+        <ul><li>Один вопрос</li><li>Ответ голосовым сообщением от Ирины</li></ul>
+        <a class="btn ghost" href="#anketa" data-format="Мне только спросить">Задать вопрос</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="form-sec" id="anketa">
+  <div class="wrap form-grid">
+    <div>
+      <div class="kicker" style="text-align:left">Анкета на личную работу</div>
+      <h2 class="left">Расскажите о себе</h2>
+      <p style="margin-bottom:24px">Это займет 2 минуты. Я лично прочитаю вашу анкету и напишу вам в Telegram 🙏🏻</p>
+      <form id="f" novalidate>
+        <div class="fld"><label for="f-name">Как вас зовут</label><input type="text" id="f-name" name="name" autocomplete="given-name" required></div>
+        <div class="fld"><label for="f-tg">Ваш Telegram или телефон</label><input type="text" id="f-tg" name="telegram" placeholder="@ник или +7..." required></div>
+        <div class="fld"><span class="lab">С чем хотите поработать</span>
+          <div class="chips" id="f-sfera">
+            <label><input type="checkbox" value="Деньги">Деньги</label>
+            <label><input type="checkbox" value="Отношения">Отношения</label>
+            <label><input type="checkbox" value="Реализация">Реализация</label>
+            <label><input type="checkbox" value="Состояние">Состояние</label>
+            <label><input type="checkbox" value="Найти себя">Найти себя</label>
+            <label><input type="checkbox" value="Самоценность">Самоценность</label>
+          </div>
+        </div>
+        <div class="fld"><label for="f-req">Что сейчас происходит и что хотите изменить</label><textarea id="f-req" name="request"></textarea></div>
+        <div class="fld"><label for="f-fmt">Какой формат интересен</label>
+          <select id="f-fmt" name="format">
+            <option>Пока не знаю, хочу обсудить</option>
+            <option>Личная работа 1 месяц</option>
+            <option>Личная работа 2 месяца</option>
+            <option>Личная консультация</option>
+            <option>Мне только спросить</option>
+          </select>
+        </div>
+        <label class="agree"><input type="checkbox" id="f-ok" checked> Я согласна на обработку персональных данных и на то, что Ирина напишет мне</label>
+        <button class="btn" type="submit" id="f-btn">Отправить анкету</button>
+        <div class="err" id="f-err" role="alert"></div>
+      </form>
+      <div class="thanks" id="thanks">
+        <div class="t">Спасибо, анкета у меня ♥️</div>
+        <p>Я напишу вам в ближайшее время. Если хотите быстрее, напишите мне сами в Telegram</p>
+        <a class="btn" href="https://t.me/florise_irina" target="_blank" rel="noopener">Написать @florise_irina</a>
+      </div>
+    </div>
+    <div class="ph"><div class="frame"><img src="img/anketa.jpg" alt="Ирина Гребенюкова" loading="lazy"></div></div>
+  </div>
+</section>
+
+<footer>
+  <div class="soc">
+    <a href="https://www.youtube.com/@irina_florise" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M23 7.2a3 3 0 0 0-2.1-2.1C19 4.6 12 4.6 12 4.6s-7 0-8.9.5A3 3 0 0 0 1 7.2 31 31 0 0 0 .5 12a31 31 0 0 0 .5 4.8 3 3 0 0 0 2.1 2.1c1.9.5 8.9.5 8.9.5s7 0 8.9-.5a3 3 0 0 0 2.1-2.1 31 31 0 0 0 .5-4.8 31 31 0 0 0-.5-4.8zM9.7 15.1V8.9l5.8 3.1z"/></svg>YouTube</a>
+    <a href="https://t.me/peoplenewtning" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M21.9 4.3 18.6 20c-.2 1.1-.9 1.4-1.8.9l-5-3.7-2.4 2.3c-.3.3-.5.5-1 .5l.4-5.1 9.2-8.3c.4-.4-.1-.6-.6-.2L6 13.6l-4.9-1.5c-1.1-.3-1.1-1.1.2-1.6L20.4 3c.9-.3 1.7.2 1.5 1.3z"/></svg>Telegram канал</a>
+    <a href="https://t.me/florise_irina" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M21.9 4.3 18.6 20c-.2 1.1-.9 1.4-1.8.9l-5-3.7-2.4 2.3c-.3.3-.5.5-1 .5l.4-5.1 9.2-8.3c.4-.4-.1-.6-.6-.2L6 13.6l-4.9-1.5c-1.1-.3-1.1-1.1.2-1.6L20.4 3c.9-.3 1.7.2 1.5 1.3z"/></svg>Написать Ирине</a>
+  </div>
+  Ирина Гребенюкова · тренер духовного роста и энерготерапевт<br>
+  Работа с мышлением не является медицинской или психотерапевтической помощью и не заменяет ее.
+</footer>
+
+<div class="sticky"><a class="btn" style="width:100%" href="#anketa">Хочу в личную работу</a></div>
+<script>
+{
+  const SHEET = "https://script.google.com/macros/s/AKfycbwZNJxbmarbbimY87ydj2x7skVhUzYzqEWvVVOayOgqK8VfXeIUbkqqZsJRnyqN5cWu9g/exec";
+  const sticky = document.querySelector('.sticky');
+  const onScroll = () => sticky.classList.toggle('on', window.scrollY > 700 && !isNear('#anketa'));
+  function isNear(sel){ const r = document.querySelector(sel).getBoundingClientRect(); return r.top < innerHeight && r.bottom > 0; }
+  window.addEventListener('scroll', onScroll, {passive:true}); onScroll();
+
+  const fmt = document.getElementById('f-fmt');
+  document.querySelectorAll('[data-format]').forEach(a => a.addEventListener('click', () => {
+    const v = a.dataset.format;
+    [...fmt.options].forEach(o => { if (o.text === v) fmt.value = o.value; });
+  }));
+
+  function src(){ try { const u = new URL(location.href); return u.searchParams.get('utm_source') || document.referrer || 'прямой'; } catch(e){ return ''; } }
+
+  const form = document.getElementById('f'), err = document.getElementById('f-err'), btn = document.getElementById('f-btn');
+  form.addEventListener('submit', e => {
+    e.preventDefault(); err.textContent = '';
+    const name = form.name.value.trim(), tg = form.telegram.value.trim();
+    if (!name || !tg){ err.textContent = 'Напишите, пожалуйста, имя и Telegram или телефон'; return; }
+    if (!document.getElementById('f-ok').checked){ err.textContent = 'Нужно согласие на обработку данных'; return; }
+    const sf = [...document.querySelectorAll('#f-sfera input:checked')].map(i => i.value).join(', ');
+    const req = 'Формат: ' + fmt.value + '; Сферы: ' + (sf || 'не выбрано') + '; Запрос: ' + form.request.value.trim() + '; Источник: ' + src();
+    const p = { tab:'Личная работа', name:name, telegram:tg, request:req, consent:'да' };
+    const q = Object.keys(p).map(k => k + '=' + encodeURIComponent(p[k])).join('&');
+    btn.disabled = true; btn.textContent = 'Отправляю...';
+    fetch(SHEET + '?' + q, { mode:'no-cors' }).catch(() => {}).finally(() => {
+      form.style.display = 'none'; document.getElementById('thanks').style.display = 'block';
+    });
+  });
+}
+</script>
+</body>
+</html>
