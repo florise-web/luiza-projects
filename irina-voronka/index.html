@@ -49,6 +49,18 @@ h2{font-size:clamp(28px,4vw,40px);line-height:1.1;margin:8px 0 10px;letter-spaci
 .chc{background:var(--paper);border:1px solid var(--line);border-radius:22px;padding:12px;text-decoration:none;color:inherit;display:block}
 .chc img{width:100%;border-radius:14px;display:block}
 .chc b{display:block;font-size:22px;margin:12px 6px 0}.chc span{display:block;color:var(--muted);font-size:15px;margin:2px 6px 6px}
+.why{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-bottom:26px}
+@media(max-width:760px){.why{grid-template-columns:1fr}}
+.why div{background:#fbe9e2;border-radius:18px;padding:16px 18px;font-size:16px}.why b{display:block;font-size:17px;margin-bottom:4px;color:#8d3b26}
+.steps{counter-reset:s;display:flex;flex-direction:column;gap:12px}
+.stp{display:grid;grid-template-columns:54px 1fr auto;gap:14px;align-items:center;background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:16px 18px}
+@media(max-width:760px){.stp{grid-template-columns:44px 1fr}.stp .pl{grid-column:2}}
+.stp:before{counter-increment:s;content:counter(s);width:44px;height:44px;border-radius:14px;background:var(--green);color:#fff;font-weight:800;font-size:20px;display:flex;align-items:center;justify-content:center}
+.stp b{display:block;font-size:18px}.stp span{color:var(--muted);font-size:15px}
+.pl{font-weight:800;color:var(--green);white-space:nowrap;font-size:15px}
+.goalbar{margin-top:22px;background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:18px}
+.gb{height:16px;border-radius:99px;background:#eadfce;position:relative;overflow:hidden;margin:10px 0 6px}
+.gb i{position:absolute;left:0;top:0;bottom:0;border-radius:99px}
 /* fixes */
 .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
 @media(max-width:760px){.cards{grid-template-columns:1fr}}
@@ -108,7 +120,7 @@ footer{padding:70px 0 50px;text-align:center}
   <span class="tag">Воронка «88» · коротко за 2 минуты</span>
   <h1>Пишут «88» многие.<br><em class="l">Доходят до покупки — единицы.</em></h1>
   <p>Что сейчас не так, что меняем и что для этого нужно от вас.</p>
-  <div class="nav"><a href="#seychas">Сейчас</a><a href="#kanaly">Откуда люди</a><a href="#pravki">3 правки</a><a href="#kak">Как будет</a><a href="#video">3 видео</a><a href="#ceny">Цены</a><a href="#nuzhno">Что нужно</a><a href="#kogda">Когда</a><a href="teksty.html">Все тексты</a></div>
+  <div class="nav"><a href="#seychas">Сейчас</a><a href="#kanaly">Откуда люди</a><a href="#bot">Переход в бот</a><a href="#pravki">3 правки</a><a href="#kak">Как будет</a><a href="#video">3 видео</a><a href="#ceny">Цены</a><a href="#nuzhno">Что нужно</a><a href="#kogda">Когда</a><a href="teksty.html">Все тексты</a></div>
 </div></header>
 
 <main class="wrap">
@@ -137,6 +149,31 @@ footer{padding:70px 0 50px;text-align:center}
     <a class="chc" href="https://www.instagram.com/irina_florise/" target="_blank" rel="noopener"><img src="img/ig-profil.jpg" alt="Instagram irina_florise"><b>69% людей</b><span>Instagram · 117 тыс подписчиков</span></a>
     <a class="chc" href="https://www.youtube.com/@irina_florise" target="_blank" rel="noopener"><img src="img/youtube.jpg" alt="YouTube"><b>24%</b><span>YouTube · 13 тыс подписчиков</span></a>
     <a class="chc" href="https://t.me/peoplenewtning" target="_blank" rel="noopener"><img src="img/tg-kanal.jpg" alt="Telegram-канал" style="max-height:240px;object-fit:cover;object-position:top"><b>меньше 1%</b><span>Канал «Люди новой мысли» · 3 329</span></a>
+  </div>
+</section>
+
+<section id="bot" class="reveal">
+  <div class="k">Главная задача</div>
+  <h2>Как поднимаем переход в бот: с 21% до 40%</h2>
+  <p class="lead">Почему сейчас не переходят — и что делаем с каждой причиной.</p>
+  <div class="why">
+    <div><b>Не видят сообщение</b>Оно падает в папку «Запросы», о ней мало кто знает.</div>
+    <div><b>Отложили «на потом»</b>Написали слово вечером, лёжа с телефоном, — и забыли.</div>
+    <div><b>Нет причины идти</b>Непонятно, что именно получат и зачем открывать Telegram. А у части людей Telegram просто нет.</div>
+  </div>
+  <div class="steps">
+    <div class="stp"><div><b>Подсказываем, где искать</b><span>В рилсе голосом и в ответе на комментарий: «Видео в директе, загляните в «Запросы»»</span></div><div class="pl">не видят</div></div>
+    <div class="stp"><div><b>Понятное первое сообщение</b><span>Конкретно, что получит: «как я за полгода переехала к морю… по шагам». Одна кнопка «Хочу видео». Пробуем 2 варианта текста и оставляем лучший</span></div><div class="pl">нет причины</div></div>
+    <div class="stp"><div><b>Кусочек пользы прямо в директе</b><span>После кнопки — превью майнд-карты картинкой: «Полностью и видео — в боте». Человек видит, ради чего идти</span></div><div class="pl">нет причины</div></div>
+    <div class="stp"><div><b>Напоминание через 3 часа — голосом Ирины</b><span>Только тем, кто не перешёл. Живой голос замечают лучше, чем текст</span></div><div class="pl">отложили</div></div>
+    <div class="stp"><div><b>Последнее напоминание через ~20 часов</b><span>Пока окно 24 часа открыто: «Последний раз напоминаю — дальше не буду писать». Без давления и без фальшивых таймеров</span></div><div class="pl">отложили</div></div>
+    <div class="stp"><div><b>Нет Telegram? Видео — по обычной ссылке</b><span>Вторая кнопка «Смотреть без Telegram»: видео открывается в браузере, а в конце — приглашение в клуб</span></div><div class="pl">нет Telegram</div></div>
+    <div class="stp"><div><b>Сторис раз в неделю</b><span>«Писали 88 и не нашли видео? Загляните в директ»</span></div><div class="pl">не видят</div></div>
+  </div>
+  <div class="goalbar">
+    <b>Считаем каждую неделю</b>
+    <div class="gb"><i style="width:21%;background:#c9b8a4"></i></div><span style="color:var(--muted);font-size:14px">сейчас: 21 из 100 доходят до бота</span>
+    <div class="gb"><i style="width:40%;background:var(--green)"></i></div><span style="color:var(--muted);font-size:14px">цель: 40 из 100 — уже вдвое больше покупок при тех же рилсах</span>
   </div>
 </section>
 
