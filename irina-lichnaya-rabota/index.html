@@ -261,6 +261,14 @@ footer .soc{margin:0 0 16px}
   .hero .btns{justify-content:center}
   .hero h1{font-size:34px}
 }
+
+.pframe{width:100%;max-width:470px;justify-self:center}
+.res-grid,.ap-grid,.about-grid{align-items:center}
+.res-grid .frame img,.ap-grid .frame img,.about-grid .frame img{height:auto;border:0;border-radius:290px 290px 18px 18px}
+.hero-photo,.form-grid .ph{max-width:470px}
+.how-photo{border-radius:28px;border:1px solid rgba(212,174,110,.55);padding:12px}
+.how-photo img{border-radius:18px}
+@media(max-width:900px){.pframe{max-width:380px}.res-grid .pframe,.about-grid .pframe{order:-1}}
 </style>
 </head>
 <body>
@@ -324,7 +332,7 @@ footer .soc{margin:0 0 16px}
 
 <section class="glow">
   <div class="wrap res-grid">
-    <img src="img/menyaetsya.jpg" alt="Ирина" loading="lazy">
+    <div class="pframe"><div class="frame"><img src="img/menyaetsya.jpg" alt="Ирина" loading="lazy"></div></div>
     <div>
       <div class="kicker" style="text-align:left">Что может измениться</div>
       <h2 class="left">Вы перестаете жить из «надо»</h2>
@@ -361,7 +369,7 @@ footer .soc{margin:0 0 16px}
         <div class="pl"><div class="n">III</div><div><b>Действия</b><p>Переводим новое в непривычные для вас действия. Путь к новой реальности лежит через то, чего вы еще не делали</p></div></div>
       </div>
     </div>
-    <img src="img/podhod.jpg" alt="Ирина Гребенюкова" loading="lazy">
+    <div class="pframe"><div class="frame"><img src="img/podhod.jpg" alt="Ирина Гребенюкова" loading="lazy"></div></div>
   </div>
 </section>
 
@@ -425,7 +433,7 @@ footer .soc{margin:0 0 16px}
 
 <section class="glow">
   <div class="wrap about-grid">
-    <img src="img/obo-mne.jpg" alt="Ирина Гребенюкова" loading="lazy">
+    <div class="pframe"><div class="frame"><img src="img/obo-mne.jpg" alt="Ирина Гребенюкова" loading="lazy"></div></div>
     <div>
       <div class="kicker" style="text-align:left">Обо мне</div>
       <h2 class="left">Ирина Гребенюкова</h2>
