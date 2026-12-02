@@ -269,6 +269,17 @@ footer .soc{margin:0 0 16px}
 .how-photo{border-radius:28px;border:1px solid rgba(212,174,110,.55);padding:12px}
 .how-photo img{border-radius:18px}
 @media(max-width:900px){.pframe{max-width:380px}.res-grid .pframe,.about-grid .pframe{order:-1}}
+
+.hero-photo .frame img{aspect-ratio:3/5;object-position:50% 0}
+.hero .btn{white-space:nowrap}
+@media(min-width:601px) and (max-width:900px){
+  .hero-grid{align-items:stretch}
+  .hero-photo{display:flex}
+  .hero-photo .frame{width:100%}
+  .hero-photo .frame img{height:100%;aspect-ratio:auto;min-height:520px}
+  .hero .btn{font-size:14px;padding:18px 22px;letter-spacing:.06em}
+  .hero .btns{flex-direction:column;align-items:flex-start}
+}
 </style>
 </head>
 <body>
