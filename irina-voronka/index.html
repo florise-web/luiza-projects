@@ -201,8 +201,8 @@ footer{padding:70px 0 50px;text-align:center}
   <h2>Три слова, три видео</h2>
   <p class="lead">Под разными рилсами разное слово. Через пару недель видно, какое видео продаёт лучше, и оставляем его.</p>
   <div class="vids">
-    <div class="v v1"><div class="num">88</div><h3>Длинное, 20 минут</h3><p>То самое, на котором раньше было больше всего продаж. Сначала подарок от тревоги, потом урок.</p></div>
-    <div class="v v2"><div class="num">77</div><h3>Сразу продажа</h3><p>Без урока: после приветствия сразу приглашение в клуб с результатами учениц.</p></div>
+    <div class="v v1"><div class="num">88</div><h3>Старое видео, 20 минут</h3><p>То самое длинное, на котором раньше было больше всего продаж. Сначала подарок от тревоги, потом урок.</p></div>
+    <div class="v v2"><div class="num">77</div><h3>Новое видео</h3><p>Ирина его еще не записала. Пока видео нет, слово 77 под рилсами не запускаем.</p></div>
     <div class="v v3"><div class="num">55</div><h3>Майнд-карта</h3><p>Новое видео: 7 шагов на 30 дней. Тоже сначала подарок от тревоги.</p></div>
   </div>
 </section>
@@ -225,7 +225,7 @@ footer{padding:70px 0 50px;text-align:center}
   <p class="lead">Отмечайте галочкой, отметки сохранятся на этом телефоне или компьютере.</p>
   <div class="todo" id="todo">
     <label><input type="checkbox" data-k="t1"><div><div class="t">Голосовое для напоминания в директе</div><div class="w">~20 секунд, текст готов · до 3 декабря</div></div></label>
-    <label><input type="checkbox" data-k="t2"><div><div class="t">Длинное 20-минутное видео в хорошем качестве</div><div class="w">для слова 77 · до 3 декабря</div></div></label>
+    <label><input type="checkbox" data-k="t2"><div><div class="t">Новое видео для слова 77</div><div class="w">Ирина записывает, когда будет готова. До этого 77 не запускаем</div></div></label>
     <label><input type="checkbox" data-k="t3"><div><div class="t">Видео по майнд-карте</div><div class="w">для слова 55 · до 4 декабря</div></div></label>
     <label><input type="checkbox" data-k="t4"><div><div class="t">Ссылки оплаты на 3 900 ₽ и 2 900 ₽</div><div class="w">до 4 декабря</div></div></label>
   </div>
@@ -261,10 +261,10 @@ function show(k){var m=M[k];D.forEach(function(d,i){d.className='dot'+(i<m.buy?'
   document.getElementById('tNow').className=k==='now'?'on':'';document.getElementById('tGoal').className=k==='goal'?'on':''}
 document.getElementById('tNow').onclick=function(){show('now')};document.getElementById('tGoal').onclick=function(){show('goal')};
 show('now');
-var S=[['Рилс','«Напишите 88, пришлю урок с моим алгоритмом»'],['Ответ в комментах','«Отправила вам в директ ❤️»'],['Директ','История Ирины и кнопка «Хочу узнать алгоритм»'],['Ссылка в бота','«Подумайте о своём желании» и кнопка в Telegram'],['Напоминание','Через 2 часа: квартира с видом на море'],['Бот','16 лет в найме, Сочи и подарок'],['Подарок','Практика от тревоги, 5 минут'],['Видео','88 длинное, 55 по майнд-карте, 77 сразу оффер'],['Майнд-карта','7 шагов на 30 дней'],['Приглашение в клуб','Результаты Ирины, система, скрины учениц и цена'],['Дожим 1: боль','До каких пор я буду это терпеть?'],['Дожим 2: результаты','Девочки покупают каждый день, скрины оплат'],['Дожим 3: последнее','Как за неделю перейти в другую реальность'],['Добро пожаловать','Не всё сразу: одно желание, один урок'],['Продление','На 27-й день: итог месяца и мотивация идти дальше']];
+var S=[['Рилс','«Напишите 88, пришлю урок с моим алгоритмом»'],['Ответ в комментах','«Отправила вам в директ ❤️»'],['Директ','История Ирины и кнопка «Хочу узнать алгоритм»'],['Ссылка в бота','«Подумайте о своём желании» и кнопка в Telegram'],['Напоминание','Через 2 часа: квартира с видом на море'],['Бот','16 лет в найме, Сочи и подарок'],['Подарок','Практика от тревоги, 5 минут'],['Видео','88 старое длинное, 55 майнд-карта, 77 новое (еще не записано)'],['Майнд-карта','7 шагов на 30 дней'],['Приглашение в клуб','Результаты Ирины, система, скрины учениц и цена'],['Дожим 1: боль','До каких пор я буду это терпеть?'],['Дожим 2: результаты','Девочки покупают каждый день, скрины оплат'],['Дожим 3: последнее','Как за неделю перейти в другую реальность'],['Добро пожаловать','Не всё сразу: одно желание, один урок'],['Продление','На 27-й день: итог месяца и мотивация идти дальше']];
 var car=document.getElementById('car');
 S.forEach(function(s,i){var n=('0'+(i+1)).slice(-2);var el=document.createElement('div');el.className='slide';
-  var im=document.createElement('img');im.src='img/new-m'+n+'.jpg?v=12031624';im.alt=s[0];im.loading='lazy';im.onclick=function(){var lb=document.getElementById('lb');lb.querySelector('img').src=im.src;lb.classList.add('on')};
+  var im=document.createElement('img');im.src='img/new-m'+n+'.jpg?v=12040734';im.alt=s[0];im.loading='lazy';im.onclick=function(){var lb=document.getElementById('lb');lb.querySelector('img').src=im.src;lb.classList.add('on')};
   var t=document.createElement('div');t.className='s';t.textContent=(i+1)+'. '+s[0];var d=document.createElement('div');d.className='d';d.textContent=s[1];
   el.append(im,t,d);car.appendChild(el)});
 document.getElementById('lb').onclick=function(){this.classList.remove('on')};
