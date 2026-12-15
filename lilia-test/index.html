@@ -101,10 +101,11 @@ details p{margin:0;padding:0 0 18px}
 <script>
 /* ============ НАСТРОЙКИ ============
    CLUB   ссылка на оплату клуба, PRICE его цена. SITE сайт клуба.
+   SUPPORT аккаунт поддержки без @, туда ведет запись на сессию. Пусто: блока записи нет.
    CHANNEL канал Лили. APP ссылка на мини апп (https://t.me/бот/имя), пусто: кнопки «Отправить подруге» нет.
    STATS  адрес Google-скрипта. Пусто: ничего не отправляется. Уходят только
           «начала», «дошла до конца», нажатия кнопок и метка источника (?s=ig), без ответов и имени. */
-var CFG = { CLUB:'https://t.me/tribute/app?startapp=s1f7J', PRICE:'1 990 ₽', SITE:'https://lia-zhe.github.io/', CHANNEL:'https://t.me/Liazhe_tg', APP:'', STATS:'',
+var CFG = { CLUB:'https://t.me/tribute/app?startapp=s1f7J', PRICE:'1 990 ₽', SITE:'https://lia-zhe.github.io/', SUPPORT:'mari_loseva', CHANNEL:'https://t.me/Liazhe_tg', APP:'', STATS:'',
  /* Тема месяца показывается до этой даты включительно, потом строка исчезает сама */
  MONTH:'Моя следующая глава', TILL:'2027-01-13' };
 
@@ -216,7 +217,8 @@ function result(){
  '<ul><li>мои подкасты и короткие практики, все в записи</li><li>стихи, в которых узнаешь себя</li><li>маленькая смелость: один шаг в месяц</li><li>чат со своими, где можно и просто помолчать</li></ul>'+
  (now<=CFG.TILL?'<p>Тема сейчас: <b>«'+CFG.MONTH+'»</b>. Что взять с собой дальше, а что давно пора выложить.</p>':'')+
  '<a class="btn" id="cl" href="'+CFG.CLUB+'" target="_blank" rel="noopener">Хочу в клуб</a><a class="more" id="si" href="'+CFG.SITE+'" target="_blank" rel="noopener">Посмотреть, что внутри</a></div>'+
- '<p class="sm">На личных встречах с психологом платишь за каждый час, зато говорите только о тебе. Клуб их не заменяет, личных разборов в нем нет.</p>'+
+ (CFG.SUPPORT?'<div class="card"><h3>Хочешь поговорить со мной лично?</h3><p>Можно записаться на сессию: час онлайн, только ты и я. Напиши в поддержку, там подскажут свободное время и цену.</p><a class="btn g" id="se" href="https://t.me/'+CFG.SUPPORT+'?text='+encodeURIComponent('Здравствуйте! Прошла тест «Нужен ли мне психолог?» и хочу записаться к Лиле на личную сессию.')+'" target="_blank" rel="noopener">Записаться на сессию</a><p class="sm" style="text-align:center">Поддержка: @'+CFG.SUPPORT+'</p></div>':'')+
+ '<p class="sm">Клуб не заменяет личную работу с психологом, личных разборов в нем нет.</p>'+
  '<h2>Если сомневаешься</h2>'+F.map(function(x){return '<details><summary>'+x[0]+'</summary><p>'+x[1]+'</p></details>';}).join('');
  if(n)h+='<h2>А это попробуй сегодня вечером</h2><div class="card"><p>'+r.st+'</p></div>';
  h+='<p style="margin-top:36px">Пока не готова в клуб? Приходи в канал, там мои стихи и психология без умных слов.</p><a class="btn g" id="ch" href="'+CFG.CHANNEL+'" target="_blank" rel="noopener">Канал Лили</a>'+
@@ -226,7 +228,7 @@ function result(){
  show(h,1);app.style.paddingTop='0';
  var past=function(){var c=$('#club'),b=$('#st');if(c&&b){var q=c.getBoundingClientRect();b.className='stick'+(q.bottom<60?' on':'');}};
  window.onscroll=past;
- [['#cl','клуб'],['#cl2','клуб снизу'],['#si','сайт'],['#ch','канал'],['#sh','подруге']].forEach(function(x){var a=$(x[0]);if(a)a.onclick=function(e){stat('нажала: '+x[1]);if(tg&&/^https:\/\/t\.me\//.test(a.href)){e.preventDefault();try{tg.openTelegramLink(a.href);}catch(z){location.href=a.href;}}};});
+ [['#cl','клуб'],['#cl2','клуб снизу'],['#si','сайт'],['#se','сессия'],['#ch','канал'],['#sh','подруге']].forEach(function(x){var a=$(x[0]);if(a)a.onclick=function(e){stat('нажала: '+x[1]);if(tg&&/^https:\/\/t\.me\//.test(a.href)){e.preventDefault();try{tg.openTelegramLink(a.href);}catch(z){location.href=a.href;}}};});
  $('#ag').onclick=intro;
 }
 intro();
